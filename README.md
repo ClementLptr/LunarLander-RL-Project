@@ -1,41 +1,79 @@
-# Autonomous Lunar Landing
+# Autonomous Lunar Landing — DQN vs PPO
 
-## Course: Reinforcement Learning
-
-## Project Objective
-The goal of this project is to train an autonomous agent using Reinforcement Learning (RL) to land a spacecraft safely on the Moon in the OpenAI Gym Lunar Lander environment. The agent must learn to:
-- Stabilize the lander
-- Minimize fuel consumption
-- Land smoothly while dealing with gravity, inertia, and dynamic uncertainties
+## Overview
+This project trains and compares Deep Reinforcement Learning agents to land a spacecraft safely in the Gymnasium **LunarLander** environment, balancing stability, precision, and fuel consumption (CentraleSupélec, March 2025).
 
 <div align="center">
-  <img src="figures/env.gif" alt="TFB Agent" height="200"/>
-</div>
+  <img src="figures/env.gif" alt="Lunar Lander RL Agent" height="200"/>
+</div>div>
 
-## Motivation for Choosing Lunar Lander
-- **Complex problem**: The agent must optimize multiple constraints (fuel efficiency, stability, and precision) in a complex, partially observable environment.
-- **Strong foundation for RL applications**: The project offers an opportunity to apply key RL concepts such as policy learning, reward shaping, and the exploration-exploitation tradeoff.
+## Implemented Agents
+We implemented and compared two RL algorithms on the LunarLander environment:
+- **DQN (Deep Q-Network)**: Value-based discrete control with experience replay and target networks.
+- **PPO (Proximal Policy Optimization)**: Policy-gradient optimization with clipped surrogate objective for stable training.
 
-## Implemented RL Agents
-This project will implement and compare different RL algorithms:
-- **DQN (Deep Q-Network)**: Discrete action control with experience replay.
-- **PPO (Proximal Policy Optimization)**: Policy gradient method for better stability.
+## Repository Structure
+```text
+LunarLander-RL-Project/
+├── DQN Implementation.ipynb      # DQN training, evaluation, and curves
+├── PPO implementation.ipynb      # PPO training and experiments
+├── PPO solution Cyrielle.ipynb   # Alternative PPO implementation (co-author contribution)
+├── Project Presentation.pdf      # Slide deck with results and analysis
+├── RL_Lunar_Lander__Poster.pdf   # Summary poster
+├── figures/                      # Training curves and environment GIF
+├── models/                       # Saved model weights
+├── requirements.txt
+└── README.md
+```
 
-## Expected Results & Challenges
-### Expected Outcomes
-- A trained RL agent capable of landing safely with a high success rate.
-- Performance comparison of **DQN vs PPO** (learning speed, stability, final reward).
-- Graphs and visualizations of training curves, landing attempts, and agent improvements.
+## Installation & Usage
+```bash
+git clone https://github.com/ClementLptr/LunarLander-RL-Project
+cd LunarLander-RL-Project
+pip install -r requirements.txt
+jupyter notebook
+```
+Run `DQN Implementation.ipynb` or `PPO implementation.ipynb` to reproduce training and evaluation plots.
 
-### Challenges
-- **Exploration vs Exploitation**: The agent must balance random actions with optimizing learned strategies.
-- **Reward Shaping**: Proper tuning of the reward function is crucial for efficient learning.
-
-## Conclusion
-This project will demonstrate the power of Deep RL for autonomous spacecraft landing. The results could be extended to drone landings, robotic control, or real-world aerospace applications.
+## Key Takeaways
+- Compared **DQN** and **PPO** on learning speed, training stability, and final landing performance (see notebooks, `Project Presentation.pdf`, and `RL_Lunar_Lander__Poster.pdf`).
+- Explored exploration–exploitation schedules, hyperparameter sensitivity, and reward dynamics in continuous-state / discrete-action control.
 
 ---
-**Author:** Clément Leprêtre, Cyrielle Théobald
+**Authors**: Clément Leprêtre ([LinkedIn](https://www.linkedin.com/in/clement-lepretre)), Cyrielle Théobald
 
-**Repository:** [GitHub - LunarLander-RL-Project](https://github.com/ClementLptr/LunarLander-RL-Project)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
